@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T00:40:37+00:00",
+ "generated": "2026-11-29T00:45:28+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -27,34 +27,6 @@
   }
  },
  "events": [
-  {
-   "id": "marex-aff32c4d1962",
-   "title": "Pacific Marine Expo 2026",
-   "start": "2026-11-19",
-   "end": "2026-11-21",
-   "allDay": true,
-   "category": "industry",
-   "subtype": "",
-   "location": "Seattle Convention Center Arch Building, Seattle, WA",
-   "notes": "Largest commercial marine trade show on the West Coast. Expo hours 10am–5pm daily (2pm close Friday). Free advance registration, $50 onsite. Fisherman of the Year contest, education program, Fisher Poets, and 500+ exhibitors.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.pacificmarineexpo.com/"
-  },
-  {
-   "id": "marex-a85ed4f734e7",
-   "title": "WDFW Fish & Wildlife Commission Meeting",
-   "start": "2026-11-19",
-   "end": "2026-11-21",
-   "allDay": true,
-   "category": "regulatory",
-   "subtype": "",
-   "location": "Hybrid — Spokane, WA",
-   "notes": "Fish & Wildlife Commission meeting (hybrid, Spokane). Agendas:",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://wdfw.wa.gov/about/commission/meetings/2026"
-  },
   {
    "id": "marex-fc1a8870763a",
    "title": "Port of Seattle — Special Commission Meeting",
