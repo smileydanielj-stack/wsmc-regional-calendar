@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:45:28+00:00",
+ "generated": "2026-12-01T00:59:39+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -27,34 +27,6 @@
   }
  },
  "events": [
-  {
-   "id": "marex-fc1a8870763a",
-   "title": "Port of Seattle — Special Commission Meeting",
-   "start": "2026-11-23T12:00-08:00",
-   "end": "2026-11-23T14:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "Pier 69, 2711 Alaskan Way, Seattle, WA 98121",
-   "notes": "Special Commission Meeting. Agenda and",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://meetings.portseattle.org/meetings"
-  },
-  {
-   "id": "marex-db4d9e32953d",
-   "title": "Port of Olympia — Commission Meeting",
-   "start": "2026-11-23T16:00-08:00",
-   "end": "2026-11-23T18:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "Olympics Room, 626 Columbia St NW, Suite 1B, Olympia, WA 98501",
-   "notes": "Regular Commission Meeting (2nd & 4th Mondays, 4 PM).",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://portolympia.com/commission/"
-  },
   {
    "id": "marex-e97d72f20b75",
    "title": "Port of Longview — Regular Commission Meeting",
@@ -686,8 +658,8 @@
    "url": "https://portofkalama.com/discover-the-port/board-of-commissioners/"
   },
   {
-   "id": "naces-a6b638f0fad4",
-   "title": "BNSF Railway Company",
+   "id": "naces-dc83afa6c801",
+   "title": "BNSF Railway Company DPX",
    "start": "2026-12-29T09:00-08:00",
    "end": "2026-12-29T11:00-08:00",
    "allDay": false,
