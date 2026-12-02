@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T00:59:39+00:00",
+ "generated": "2026-12-02T21:41:36+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -11,7 +11,7 @@
  "sources": {
   "naces": {
    "ok": true,
-   "count": 151
+   "count": 153
   },
   "marex": {
    "ok": true,
@@ -27,48 +27,6 @@
   }
  },
  "events": [
-  {
-   "id": "marex-e97d72f20b75",
-   "title": "Port of Longview — Regular Commission Meeting",
-   "start": "2026-11-24T09:00-08:00",
-   "end": "2026-11-24T11:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "Port Office, 10 International Way, Longview, WA",
-   "notes": "Regular Commission Meeting (November meets 2nd & 4th Tuesday per Resolution 2025-13).",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.portoflongview.com/157/Commission-Meetings"
-  },
-  {
-   "id": "marex-7e8d1b3c0daf",
-   "title": "Port of Port Angeles — Commission Meeting",
-   "start": "2026-11-24T09:00-08:00",
-   "end": "2026-11-24T11:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "",
-   "notes": "Regular Commission Meeting.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://portofpa.com/about-us/port-commission/"
-  },
-  {
-   "id": "marex-7e1b233bcf4f",
-   "title": "Port of Vancouver USA — Commission Meeting",
-   "start": "2026-11-24T09:30-08:00",
-   "end": "2026-11-24T11:30-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "",
-   "notes": "Regular Commission Meeting.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.portvanusa.com/commission/agendas-minutes/"
-  },
   {
    "id": "marex-b4b91a1d0ce4",
    "title": "Port of Kalama — Commission Meeting",
@@ -483,6 +441,20 @@
    "allDay": false,
    "category": "drill",
    "subtype": "Deployment-GRP",
+   "location": "",
+   "notes": "",
+   "source": "naces",
+   "sourceLabel": "WA Ecology NACES",
+   "url": "https://apps.ecology.wa.gov/naces/"
+  },
+  {
+   "id": "naces-df976c5b78e8",
+   "title": "Pacific Function Fluids Mobile DPX",
+   "start": "2026-12-15T08:00-08:00",
+   "end": "2026-12-15T10:00-08:00",
+   "allDay": false,
+   "category": "drill",
+   "subtype": "Deployment",
    "location": "",
    "notes": "",
    "source": "naces",
@@ -2070,6 +2042,20 @@
    "source": "wsmc",
    "sourceLabel": "WSMC",
    "url": "https://www.wsmcoop.org"
+  },
+  {
+   "id": "naces-598244d86549",
+   "title": "Phillips 66- Moses Lake DPX",
+   "start": "2027-11-09T08:00-08:00",
+   "end": "2027-11-09T13:00-08:00",
+   "allDay": false,
+   "category": "drill",
+   "subtype": "Deployment",
+   "location": "Moses Lake",
+   "notes": "",
+   "source": "naces",
+   "sourceLabel": "WA Ecology NACES",
+   "url": "https://apps.ecology.wa.gov/naces/"
   },
   {
    "id": "marexc-06efb8175f83",
