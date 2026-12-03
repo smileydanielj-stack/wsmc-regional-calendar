@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T21:41:36+00:00",
+ "generated": "2026-12-03T15:07:29+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -27,20 +27,6 @@
   }
  },
  "events": [
-  {
-   "id": "marex-b4b91a1d0ce4",
-   "title": "Port of Kalama — Commission Meeting",
-   "start": "2026-11-25T17:30-08:00",
-   "end": "2026-11-25T19:30-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "",
-   "notes": "Regular Commission Meeting. Meets 2nd & 4th Wednesdays at 5:30pm.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://portofkalama.com/discover-the-port/board-of-commissioners/"
-  },
   {
    "id": "naces-91defa064684",
    "title": "Phillips 66 Ferndale Refinery DPX",
