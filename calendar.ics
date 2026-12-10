@@ -6,36 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:WSMC Regional Maritime & Response Calendar
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:naces-2a331b2f1c2e@wsmcoop.org
-DTSTAMP:20261209T113918Z
-DTSTART:20261202T160000Z
-DTEND:20261203T000000Z
-SUMMARY:Clean Harbors Mobile TTX
-DESCRIPTION:Table Top ECY\, FOS Coordinator\, SOS Coordinator presence re
- quested Source: WA Ecology NACES https://apps.ecology.wa.gov/naces/
-CATEGORIES:Drills & Exercises
-LOCATION:Tukwila\, WA
-URL:https://apps.ecology.wa.gov/naces/
-END:VEVENT
-BEGIN:VEVENT
-UID:naces-76cd4a0f288f@wsmcoop.org
-DTSTAMP:20261209T113918Z
-DTSTART:20261202T160000Z
-DTEND:20261202T220000Z
-SUMMARY:Marine Vacuum Service\, Inc. Mobile DPX TTX
-DESCRIPTION:Deployment\, Table Top Source: WA Ecology NACES https://apps.
- ecology.wa.gov/naces/
-CATEGORIES:Drills & Exercises
-LOCATION:Marine Vacuum Service headquarters conference room and adjacent 
- yard\, 1516 S Graham St\, Seattle\, WA 98108. The TTX will be conducted 
- in the conference room from 8:00-10:00 a.m. The DPX will be conducted in
-  the yard from 10:30 a.m.-1:30 p.m. as a controlled dry-land deployment 
- simulating response at a marine oil-transfer location.
-URL:https://apps.ecology.wa.gov/naces/
-END:VEVENT
-BEGIN:VEVENT
 UID:naces-39e54e144202@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261203T170000Z
 DTEND:20261203T200000Z
 SUMMARY:Naval Base Kitsap - Manchester Mobile TTX
@@ -48,7 +20,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-3d6ce1f33ea4@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261204T020000Z
 DTEND:20261204T033000Z
 SUMMARY:Port of Anacortes — Regular Commission Meeting
@@ -60,7 +32,7 @@ URL:https://www.portofanacortes.com/governance/commission-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-3f86d5290254@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Port of Everett — Holiday on the Bay
@@ -74,7 +46,7 @@ URL:https://www.portofeverett.com/calendar.php
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-34780246330c@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261205T190000Z
 DTEND:20261206T010000Z
 SUMMARY:Port of Bellingham — Holiday Port 2026
@@ -87,7 +59,7 @@ URL:https://www.portofbellingham.com/calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-9e7056315003@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261206T190000Z
 DTEND:20261207T010000Z
 SUMMARY:Port of Bellingham — Holiday Port 2026
@@ -100,7 +72,7 @@ URL:https://www.portofbellingham.com/calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-b06bc31c5507@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261208T170000Z
 DTEND:20261209T000000Z
 SUMMARY:Coleman Oil Company Mobile TTX
@@ -112,7 +84,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-913b206176cc@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261208T170000Z
 DTEND:20261208T190000Z
 SUMMARY:Port of Grays Harbor — Commission Meeting
@@ -124,7 +96,7 @@ URL:https://www.portofgraysharbor.com/commission
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-f5f9eeedec04@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261208T170000Z
 DTEND:20261208T190000Z
 SUMMARY:Port of Port Angeles — Commission Meeting
@@ -135,7 +107,7 @@ URL:https://portofpa.com/about-us/port-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-086a7e1ec33c@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261208T173000Z
 DTEND:20261208T193000Z
 SUMMARY:Port of Vancouver USA — Commission Meeting
@@ -146,7 +118,7 @@ URL:https://www.portvanusa.com/commission/agendas-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-272e1224714d@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261208T180000Z
 DTEND:20261208T200000Z
 SUMMARY:Port of Tacoma — Free Public Bus Tour
@@ -160,7 +132,7 @@ URL:https://www.portoftacoma.com/events/free-public-bus-tour-8
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-1b4966ae8d11@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261208T200000Z
 DTEND:20261208T220000Z
 SUMMARY:Port of Seattle — Commission Meeting
@@ -171,7 +143,7 @@ URL:https://meetings.portseattle.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-63a3c32791f9@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261209T020000Z
 DTEND:20261209T033000Z
 SUMMARY:Seattle Maritime Academy — Information Session & Tour
@@ -189,7 +161,7 @@ URL:https://maritime.seattlecentral.edu/tours-and-information
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-3c14f0555792@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261212
 SUMMARY:WPPA Winter Meeting (formerly Annual Meeting)
@@ -202,7 +174,7 @@ URL:https://www.washingtonports.org/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-3bc06629e784@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261209T160000Z
 DTEND:20261210T000000Z
 SUMMARY:REG Grays Harbor TTX
@@ -213,7 +185,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-cb5331387b33@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261209T210000Z
 DTEND:20261209T230000Z
 SUMMARY:WA Ecology — Natural Resource Damage Assessment (RDA) Committee
@@ -229,7 +201,7 @@ URL:https://ecology.wa.gov/events/spills/natural-resource-damage-assessme
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-7cf13291c418@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261210T013000Z
 DTEND:20261210T033000Z
 SUMMARY:Port of Kalama — Commission Meeting
@@ -241,7 +213,7 @@ URL:https://portofkalama.com/discover-the-port/board-of-commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-429c9c2c7f0a@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261210T160000Z
 DTEND:20261210T200000Z
 SUMMARY:Navy Region Northwest TTX
@@ -253,7 +225,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-134bf25c0b3d@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261210T160000Z
 DTEND:20261210T230000Z
 SUMMARY:TransMountain DPX
@@ -265,7 +237,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-c9b735ff8a5d@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261210T190000Z
 DTEND:20261210T210000Z
 SUMMARY:WA Board of Pilotage Commissioners — Public Meeting
@@ -278,7 +250,7 @@ URL:https://pilotage.wa.gov/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-65b55fe53052@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:WDFW Fish & Wildlife Commission Meeting
@@ -291,7 +263,7 @@ URL:https://wdfw.wa.gov/about/commission/meetings/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-726c21d3305c@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261214T160000Z
 DTEND:20261215T000000Z
 SUMMARY:Coleman Oil Company Mobile GRP DPX
@@ -302,7 +274,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-ac880e93053c@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261214T170000Z
 DTEND:20261214T210000Z
 SUMMARY:Phillips 66 Ferndale Refinery DPX
@@ -314,7 +286,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-9bf169a2a7c9@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261215T000000Z
 DTEND:20261215T020000Z
 SUMMARY:Port of Olympia — Commission Meeting
@@ -327,7 +299,7 @@ URL:https://portolympia.com/commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-fc83e1cac9f2@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261215T160000Z
 DTEND:20261216T000000Z
 SUMMARY:Coleman Oil Company Mobile GRP DPX
@@ -338,7 +310,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-df976c5b78e8@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261215T160000Z
 DTEND:20261215T180000Z
 SUMMARY:Pacific Function Fluids Mobile DPX
@@ -349,7 +321,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-2a18a6a96ad8@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261215T170000Z
 DTEND:20261215T220000Z
 SUMMARY:Shell Pipeline Company DPX
@@ -360,7 +332,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-f778c92de5cd@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
 SUMMARY:Port of Tacoma — Regular Commission Meeting
@@ -372,7 +344,7 @@ URL:https://www.portoftacoma.com/commission-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-46c6ed18f91a@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:Port of Everett — Special Commission Meeting (Hybrid)
@@ -385,7 +357,7 @@ URL:https://www.portofeverett.com/calendar.php
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-9a1d904fd16a@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:Port of Seattle — Commission Meeting
@@ -396,7 +368,7 @@ URL:https://meetings.portseattle.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-42a1523a895e@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261216T000000Z
 DTEND:20261216T020000Z
 SUMMARY:Port of Bellingham — Commission Meeting
@@ -408,7 +380,7 @@ URL:https://www.portofbellingham.com/calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-dd39d1dd19e8@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261216T170000Z
 DTEND:20261216T180000Z
 SUMMARY:PetroCard Mobile DPX
@@ -420,7 +392,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-b6a8d6eff495@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261216T170000Z
 DTEND:20261216T190000Z
 SUMMARY:Port of Longview — Regular Commission Meeting
@@ -432,8 +404,23 @@ LOCATION:Port Office\, 10 International Way\, Longview\, WA
 URL:https://www.portoflongview.com/157/Commission-Meetings
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-71006ac3df06@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:USCG Sector Columbia River — ITV Industry Day
+DESCRIPTION:U.S. Coast Guard Sector Columbia River industry day for Pacif
+ ic Northwest towing vessel operators. Details via AWO: Source: Marine Ex
+ change of Puget Sound https://www.linkedin.com/feed/update/urn:li:activi
+ ty:7533887738916503552/
+CATEGORIES:Committees & Agencies
+LOCATION:Portland\, OR (see event page)
+URL:https://www.linkedin.com/feed/update/urn:li:activity:7533887738916503
+ 552/
+END:VEVENT
+BEGIN:VEVENT
 UID:naces-ae3d682443a2@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261217T190000Z
 DTEND:20261217T230000Z
 SUMMARY:Maxum Petroleum GRP DPX
@@ -444,8 +431,21 @@ LOCATION:Maxum - Pier 15
 URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-ebfbfeb7de18@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20261217T190000Z
+DTEND:20261217T210000Z
+SUMMARY:Seattle Propeller Club — Holiday Luncheon & Raffle
+DESCRIPTION:Propeller Club of Puget Sound holiday luncheon and raffle. Ra
+ ffle ticket sales end Dec 11. Details and registration: Source: Marine E
+ xchange of Puget Sound https://www.seattlepropellerclub.org/events
+CATEGORIES:Industry & Community
+LOCATION:See event page
+URL:https://www.seattlepropellerclub.org/events
+END:VEVENT
+BEGIN:VEVENT
 UID:marex-36f7f10d271f@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261218T020000Z
 DTEND:20261218T033000Z
 SUMMARY:Port of Anacortes — Regular Commission Meeting
@@ -457,7 +457,7 @@ URL:https://www.portofanacortes.com/governance/commission-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-fe2adefdbddb@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261222T170000Z
 DTEND:20261222T190000Z
 SUMMARY:Port of Port Angeles — Commission Meeting
@@ -468,7 +468,7 @@ URL:https://portofpa.com/about-us/port-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-c33713e74c92@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261222T173000Z
 DTEND:20261222T193000Z
 SUMMARY:Port of Vancouver USA — Commission Meeting
@@ -479,7 +479,7 @@ URL:https://www.portvanusa.com/commission/agendas-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-25e2c492a2cc@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261224T013000Z
 DTEND:20261224T033000Z
 SUMMARY:Port of Kalama — Commission Meeting
@@ -491,7 +491,7 @@ URL:https://portofkalama.com/discover-the-port/board-of-commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-dc83afa6c801@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20261229T170000Z
 DTEND:20261229T190000Z
 SUMMARY:BNSF Railway Company DPX
@@ -503,7 +503,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-12b3b9edc4f7@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270105T193000Z
 DTEND:20270105T213000Z
 SUMMARY:Northwest Seaport Alliance — Managing Members Meeting
@@ -514,7 +514,7 @@ URL:https://www.nwseaportalliance.com/about-us/governance
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-62efbf7905e4@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270108T020000Z
 DTEND:20270108T033000Z
 SUMMARY:Port of Anacortes — Regular Commission Meeting
@@ -526,7 +526,7 @@ URL:https://www.portofanacortes.com/governance/commission-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-237768e16064@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270112T000000Z
 DTEND:20270112T020000Z
 SUMMARY:Port of Olympia — Commission Meeting
@@ -539,7 +539,7 @@ URL:https://portolympia.com/commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-405a50e8f947@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270112T170000Z
 DTEND:20270112T190000Z
 SUMMARY:Port of Grays Harbor — Commission Meeting
@@ -551,7 +551,7 @@ URL:https://www.portofgraysharbor.com/commission
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-4b92c8f9d1ce@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270112T170000Z
 DTEND:20270112T190000Z
 SUMMARY:Port of Port Angeles — Commission Meeting
@@ -562,7 +562,7 @@ URL:https://portofpa.com/about-us/port-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-ac3afc3b8422@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270112T173000Z
 DTEND:20270112T193000Z
 SUMMARY:Port of Vancouver USA — Commission Meeting
@@ -573,7 +573,7 @@ URL:https://www.portvanusa.com/commission/agendas-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-21c199d74678@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270112T200000Z
 DTEND:20270112T220000Z
 SUMMARY:Port of Seattle — Commission Meeting
@@ -584,7 +584,7 @@ URL:https://meetings.portseattle.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-4a7eb38cadde@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270113T020000Z
 DTEND:20270113T033000Z
 SUMMARY:Seattle Maritime Academy — Information Session & Tour
@@ -602,7 +602,7 @@ URL:https://maritime.seattlecentral.edu/tours-and-information
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-32658653b189@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270114T013000Z
 DTEND:20270114T033000Z
 SUMMARY:Port of Kalama — Commission Meeting
@@ -614,7 +614,7 @@ URL:https://portofkalama.com/discover-the-port/board-of-commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-f60a4ef047b1@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270119T200000Z
 DTEND:20270119T220000Z
 SUMMARY:Port of Tacoma — Regular Commission Meeting
@@ -625,19 +625,20 @@ URL:https://www.portoftacoma.com/commission-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-20ffde353934@wsmcoop.org
-DTSTAMP:20261209T113918Z
-DTSTART:20270121T170000Z
-DTEND:20270121T190000Z
+DTSTAMP:20261210T031706Z
+DTSTART:20270121T190000Z
+DTEND:20270121T210000Z
 SUMMARY:WA Board of Pilotage Commissioners — Public Meeting
 DESCRIPTION:Regular public meeting of the WA Board of Pilotage Commission
  ers. Meets 3rd Thursday monthly. Source: Marine Exchange of Puget Sound 
  https://pilotage.wa.gov/meetings
 CATEGORIES:Committees & Agencies
+LOCATION:2901 Third Ave\, Seattle\, WA (and virtual)
 URL:https://pilotage.wa.gov/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-8a9fc49279fc@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270122T020000Z
 DTEND:20270122T033000Z
 SUMMARY:Port of Anacortes — Regular Commission Meeting
@@ -649,7 +650,7 @@ URL:https://www.portofanacortes.com/governance/commission-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-787f99f8a9f9@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270126T000000Z
 DTEND:20270126T020000Z
 SUMMARY:Port of Olympia — Commission Meeting
@@ -662,7 +663,7 @@ URL:https://portolympia.com/commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-3ebeddbdb1ec@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270126T170000Z
 DTEND:20270126T190000Z
 SUMMARY:Port of Port Angeles — Commission Meeting
@@ -673,7 +674,7 @@ URL:https://portofpa.com/about-us/port-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-44f50441cdca@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270126T173000Z
 DTEND:20270126T193000Z
 SUMMARY:Port of Vancouver USA — Commission Meeting
@@ -684,7 +685,7 @@ URL:https://www.portvanusa.com/commission/agendas-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-056c3baffda6@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270126T200000Z
 DTEND:20270126T220000Z
 SUMMARY:Port of Seattle — Commission Meeting
@@ -695,7 +696,7 @@ URL:https://meetings.portseattle.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-1b256bd2a65f@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270128T013000Z
 DTEND:20270128T033000Z
 SUMMARY:Port of Kalama — Commission Meeting
@@ -707,20 +708,34 @@ URL:https://portofkalama.com/discover-the-port/board-of-commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-efa8a98d647a@wsmcoop.org
-DTSTAMP:20261209T113918Z
-DTSTART:20270129T003000Z
-DTEND:20270129T040000Z
+DTSTAMP:20261210T031706Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
 SUMMARY:MXPS Holiday Party & Open House!
-DESCRIPTION:Source: Marine Exchange of Puget Sound https://marexps.com/wa
- -maritime-calendar/
+DESCRIPTION:4:30-8 pm ish! Source: Marine Exchange of Puget Sound https:/
+ /marexps.com/wa-maritime-calendar/
 CATEGORIES:Industry & Community
 LOCATION:Marine Exchange of Puget Sound\, 100 W Harrison St\, Suite S560\
  , Seattle\, WA 98119
 URL:https://marexps.com/wa-maritime-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-25c2c4c1284a@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270204
+SUMMARY:Maritime Day at the Capitol
+DESCRIPTION:WPPA Port Day at the Capitol. Feb 2: Ports & Maritime recepti
+ on (location TBD). Feb 3: main program in the Columbia Room\, Legislativ
+ e Building. Free\, no registration required. Source: Marine Exchange of 
+ Puget Sound https://www.washingtonports.org/events/
+CATEGORIES:Industry & Community
+LOCATION:Legislative Building\, 416 Sid Snyder Ave SW\, Olympia\, WA
+URL:https://www.washingtonports.org/events/
+END:VEVENT
+BEGIN:VEVENT
 UID:marex-8ad26a945c28@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270202T193000Z
 DTEND:20270202T213000Z
 SUMMARY:Northwest Seaport Alliance — Managing Members Meeting
@@ -734,7 +749,7 @@ URL:https://www.nwseaportalliance.com/about-us/governance
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-c6b4f0596396@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270205T020000Z
 DTEND:20270205T033000Z
 SUMMARY:Port of Anacortes — Regular Commission Meeting
@@ -746,8 +761,35 @@ LOCATION:317 Commercial Ave\, Anacortes\, WA 98221
 URL:https://www.portofanacortes.com/governance/commission-meetings/
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-a88bd9600c6a@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270214
+SUMMARY:Seattle Boat Show 2027
+DESCRIPTION:Northwest Marine Trade Association's Seattle Boat Show\, indo
+ ors at Lumen Field Event Center and afloat at Bell Harbor Marina. Detail
+ s and tickets: Source: Marine Exchange of Puget Sound https://seattleboa
+ tshow.com/
+CATEGORIES:Industry & Community
+LOCATION:Lumen Field Event Center and Bell Harbor Marina\, Seattle\, WA
+URL:https://seattleboatshow.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-216dd5f534e5@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Seattle Boat Show — Career Fair
+DESCRIPTION:Marine industry career fair at the Seattle Boat Show\, hosted
+  by the Northwest Marine Trade Association. Time and Source: Marine Exch
+ ange of Puget Sound https://nmta.net/nmta-events/
+CATEGORIES:Industry & Community
+LOCATION:Lumen Field Event Center\, Seattle\, WA
+URL:https://nmta.net/nmta-events/
+END:VEVENT
+BEGIN:VEVENT
 UID:marex-6b362bb190df@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270209T000000Z
 DTEND:20270209T020000Z
 SUMMARY:Port of Olympia — Commission Meeting
@@ -761,7 +803,7 @@ URL:https://portolympia.com/commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-05ab5363771f@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270209T170000Z
 DTEND:20270209T190000Z
 SUMMARY:Port of Grays Harbor — Commission Meeting
@@ -774,7 +816,7 @@ URL:https://www.portofgraysharbor.com/commission
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-66faa8880cae@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270209T170000Z
 DTEND:20270209T190000Z
 SUMMARY:Port of Port Angeles — Commission Meeting
@@ -787,7 +829,7 @@ URL:https://portofpa.com/about-us/port-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-614ed1ea947b@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270209T173000Z
 DTEND:20270209T193000Z
 SUMMARY:Port of Vancouver USA — Commission Meeting
@@ -799,8 +841,21 @@ LOCATION:3103 NW Lower River Rd\, Vancouver\, WA 98660
 URL:https://www.portvanusa.com/commission/agendas-minutes/
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-4ae1f52bc13d@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270209T180000Z
+DTEND:20270209T200000Z
+SUMMARY:Puget Sound Harbor Safety Committee — Quarterly Meeting
+DESCRIPTION:PSHSC quarterly meeting. Time and location follow the 2026 pa
+ ttern\; confirm in the meeting notice. Source: Marine Exchange of Puget 
+ Sound https://marexps.com/puget-sound-harbor-safety-committee/
+CATEGORIES:Committees & Agencies
+LOCATION:WA Dept of Ecology NW Regional Office\, Shoreline\, WA (hybrid)
+URL:https://marexps.com/puget-sound-harbor-safety-committee/
+END:VEVENT
+BEGIN:VEVENT
 UID:marexc-0cf04f5cea2b@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270209T190000Z
 SUMMARY:Puget Sound Marine Firefighting Commission — Meeting
 DESCRIPTION:Meeting of the Puget Sound Marine Firefighting Commission. Th
@@ -813,7 +868,7 @@ URL:https://marexps.com/puget-sound-marine-firefighting-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-93e80e42e082@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270209T200000Z
 DTEND:20270209T220000Z
 SUMMARY:Port of Seattle — Commission Meeting
@@ -827,7 +882,7 @@ URL:https://meetings.portseattle.org/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-04e8572fb29a@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270210T020000Z
 DTEND:20270210T033000Z
 SUMMARY:Seattle Maritime Academy — Information Session & Tour
@@ -844,7 +899,7 @@ URL:https://maritime.seattlecentral.edu/tours-and-information
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-2b0480353f4e@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270211T013000Z
 DTEND:20270211T033000Z
 SUMMARY:Port of Kalama — Commission Meeting
@@ -857,7 +912,7 @@ URL:https://portofkalama.com/discover-the-port/board-of-commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-1cdeb668b4b4@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270216T180000Z
 DTEND:20270216T200000Z
 SUMMARY:Port of Tacoma — Regular Commission Meeting
@@ -869,8 +924,21 @@ LOCATION:Fabulich Center\, 3600 Port of Tacoma Rd\, Tacoma\, WA 98424
 URL:https://portal.veconnect.us/p/portoftacoma
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-e34f7331bb18@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270218T190000Z
+DTEND:20270218T210000Z
+SUMMARY:WA Board of Pilotage Commissioners — Public Meeting
+DESCRIPTION:Regular public meeting of the WA Board of Pilotage Commission
+ ers (2027 schedule\, WSR 26-24-055). Source: Marine Exchange of Puget So
+ und https://pilotage.wa.gov/meetings
+CATEGORIES:Committees & Agencies
+LOCATION:2901 Third Ave\, Seattle\, WA (and virtual)
+URL:https://pilotage.wa.gov/meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:marex-35a6d1326312@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270219T020000Z
 DTEND:20270219T033000Z
 SUMMARY:Port of Anacortes — Regular Commission Meeting
@@ -883,7 +951,7 @@ URL:https://www.portofanacortes.com/governance/commission-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-4ec20e9121c9@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270223T000000Z
 DTEND:20270223T020000Z
 SUMMARY:Port of Olympia — Commission Meeting
@@ -897,7 +965,7 @@ URL:https://portolympia.com/commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-127d4685386f@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270223T170000Z
 DTEND:20270223T190000Z
 SUMMARY:Port of Port Angeles — Commission Meeting
@@ -910,7 +978,7 @@ URL:https://portofpa.com/about-us/port-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-c2e6236b5d65@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270223T173000Z
 DTEND:20270223T193000Z
 SUMMARY:Port of Vancouver USA — Commission Meeting
@@ -923,7 +991,7 @@ URL:https://www.portvanusa.com/commission/agendas-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-a767ecde2d15@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270223T200000Z
 DTEND:20270223T220000Z
 SUMMARY:Port of Seattle — Commission Meeting
@@ -937,7 +1005,7 @@ URL:https://meetings.portseattle.org/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-6dcef80086ed@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270225T013000Z
 DTEND:20270225T033000Z
 SUMMARY:Port of Kalama — Commission Meeting
@@ -950,7 +1018,7 @@ URL:https://portofkalama.com/discover-the-port/board-of-commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-380b52e14934@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270302T193000Z
 DTEND:20270302T213000Z
 SUMMARY:Northwest Seaport Alliance — Managing Members Meeting
@@ -964,7 +1032,7 @@ URL:https://www.nwseaportalliance.com/about-us/governance
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-3a0f350e6200@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270304T160000Z
 DTEND:20270305T000000Z
 SUMMARY:ECY Spills IMT TTX Training
@@ -976,7 +1044,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-abdef87d1978@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270305T020000Z
 DTEND:20270305T033000Z
 SUMMARY:Port of Anacortes — Regular Commission Meeting
@@ -989,7 +1057,7 @@ URL:https://www.portofanacortes.com/governance/commission-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-dc844067c5f6@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270309T000000Z
 DTEND:20270309T020000Z
 SUMMARY:Port of Olympia — Commission Meeting
@@ -1003,7 +1071,7 @@ URL:https://portolympia.com/commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-34ae0d35c18c@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270309T170000Z
 DTEND:20270309T190000Z
 SUMMARY:Port of Grays Harbor — Commission Meeting
@@ -1016,7 +1084,7 @@ URL:https://www.portofgraysharbor.com/commission
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-825251aa258d@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270309T170000Z
 DTEND:20270309T190000Z
 SUMMARY:Port of Port Angeles — Commission Meeting
@@ -1029,7 +1097,7 @@ URL:https://portofpa.com/about-us/port-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-ddceb668333d@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270309T173000Z
 DTEND:20270309T193000Z
 SUMMARY:Port of Vancouver USA — Commission Meeting
@@ -1042,7 +1110,7 @@ URL:https://www.portvanusa.com/commission/agendas-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-d6c6c2bef883@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270309T200000Z
 DTEND:20270309T220000Z
 SUMMARY:Port of Seattle — Commission Meeting
@@ -1056,7 +1124,7 @@ URL:https://meetings.portseattle.org/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-f5c272f3f189@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270310T020000Z
 DTEND:20270310T033000Z
 SUMMARY:Seattle Maritime Academy — Information Session & Tour
@@ -1073,7 +1141,7 @@ URL:https://maritime.seattlecentral.edu/tours-and-information
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-ad1249d16e94@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270310T150000Z
 DTEND:20270310T210000Z
 SUMMARY:TLP/SeaPort Terminal -DPX
@@ -1084,7 +1152,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-89d4d8622b6e@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270311T013000Z
 DTEND:20270311T033000Z
 SUMMARY:Port of Kalama — Commission Meeting
@@ -1097,7 +1165,7 @@ URL:https://portofkalama.com/discover-the-port/board-of-commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-96a199d318f2@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270311T160000Z
 DTEND:20270312T000000Z
 SUMMARY:ECY Spills IMT TTX
@@ -1108,8 +1176,21 @@ CATEGORIES:Drills & Exercises
 URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-2ea9ca436b36@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270312T003000Z
+DTEND:20270312T023000Z
+SUMMARY:Seattle Propeller Club — WISTA 30th Anniversary Celebration
+DESCRIPTION:WISTA 30th Anniversary Celebration\, listed by the Propeller 
+ Club of Puget Sound. Details and registration: Source: Marine Exchange o
+ f Puget Sound https://www.seattlepropellerclub.org/events
+CATEGORIES:Industry & Community
+LOCATION:See event page
+URL:https://www.seattlepropellerclub.org/events
+END:VEVENT
+BEGIN:VEVENT
 UID:marex-9c6c47c3843a@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270316T170000Z
 DTEND:20270316T190000Z
 SUMMARY:Port of Tacoma — Regular Commission Meeting
@@ -1121,8 +1202,21 @@ LOCATION:Fabulich Center\, 3600 Port of Tacoma Rd\, Tacoma\, WA 98424
 URL:https://portal.veconnect.us/p/portoftacoma
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-29ba782c96d2@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270318T180000Z
+DTEND:20270318T200000Z
+SUMMARY:WA Board of Pilotage Commissioners — Public Meeting
+DESCRIPTION:Regular public meeting of the WA Board of Pilotage Commission
+ ers (2027 schedule\, WSR 26-24-055). Source: Marine Exchange of Puget So
+ und https://pilotage.wa.gov/meetings
+CATEGORIES:Committees & Agencies
+LOCATION:2901 Third Ave\, Seattle\, WA (and virtual)
+URL:https://pilotage.wa.gov/meetings
+END:VEVENT
+BEGIN:VEVENT
 UID:marex-aa885d428970@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270319T010000Z
 DTEND:20270319T023000Z
 SUMMARY:Port of Anacortes — Regular Commission Meeting
@@ -1135,7 +1229,7 @@ URL:https://www.portofanacortes.com/governance/commission-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-6d8dee693378@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270322T230000Z
 DTEND:20270323T010000Z
 SUMMARY:Port of Olympia — Commission Meeting
@@ -1149,7 +1243,7 @@ URL:https://portolympia.com/commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-be1f3c20fc44@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270323T160000Z
 DTEND:20270323T180000Z
 SUMMARY:Port of Port Angeles — Commission Meeting
@@ -1162,7 +1256,7 @@ URL:https://portofpa.com/about-us/port-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-3866ad6bb6e5@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270323T163000Z
 DTEND:20270323T183000Z
 SUMMARY:Port of Vancouver USA — Commission Meeting
@@ -1175,7 +1269,7 @@ URL:https://www.portvanusa.com/commission/agendas-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-9f5cf8ffbfeb@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270323T190000Z
 DTEND:20270323T210000Z
 SUMMARY:Port of Seattle — Commission Meeting
@@ -1189,7 +1283,7 @@ URL:https://meetings.portseattle.org/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-edc2f86561fb@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270325T003000Z
 DTEND:20270325T023000Z
 SUMMARY:Port of Kalama — Commission Meeting
@@ -1202,7 +1296,7 @@ URL:https://portofkalama.com/discover-the-port/board-of-commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-b1e5c9ab6931@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270402T010000Z
 DTEND:20270402T023000Z
 SUMMARY:Port of Anacortes — Regular Commission Meeting
@@ -1215,7 +1309,7 @@ URL:https://www.portofanacortes.com/governance/commission-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-c20f9b5964b7@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270406T183000Z
 DTEND:20270406T203000Z
 SUMMARY:Northwest Seaport Alliance — Managing Members Meeting
@@ -1229,7 +1323,7 @@ URL:https://www.nwseaportalliance.com/about-us/governance
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-9ffbbc0d3744@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270412T230000Z
 DTEND:20270413T010000Z
 SUMMARY:Port of Olympia — Commission Meeting
@@ -1243,7 +1337,7 @@ URL:https://portolympia.com/commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-df47b876822a@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270413T080000Z
 DTEND:20270415T080000Z
 SUMMARY:Oregon OEM
@@ -1255,7 +1349,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-8285f09b2a47@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270413T160000Z
 DTEND:20270413T180000Z
 SUMMARY:Port of Grays Harbor — Commission Meeting
@@ -1268,7 +1362,7 @@ URL:https://www.portofgraysharbor.com/commission
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-134124c30e94@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270413T160000Z
 DTEND:20270413T180000Z
 SUMMARY:Port of Port Angeles — Commission Meeting
@@ -1281,7 +1375,7 @@ URL:https://portofpa.com/about-us/port-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-f29d7c3bfb75@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270413T163000Z
 DTEND:20270413T183000Z
 SUMMARY:Port of Vancouver USA — Commission Meeting
@@ -1294,7 +1388,7 @@ URL:https://www.portvanusa.com/commission/agendas-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-3af35b0c6377@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270413T190000Z
 DTEND:20270413T210000Z
 SUMMARY:Port of Seattle — Commission Meeting
@@ -1308,7 +1402,7 @@ URL:https://meetings.portseattle.org/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-6dd7b52ba82f@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270414T010000Z
 DTEND:20270414T023000Z
 SUMMARY:Seattle Maritime Academy — Information Session & Tour
@@ -1325,7 +1419,7 @@ URL:https://maritime.seattlecentral.edu/tours-and-information
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-e87957d196c2@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270414T150000Z
 DTEND:20270414T220000Z
 SUMMARY:Phillips 66 - Tacoma Terminal TTX/DPX
@@ -1336,7 +1430,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-62397eb5f569@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270415T003000Z
 DTEND:20270415T023000Z
 SUMMARY:Port of Kalama — Commission Meeting
@@ -1349,7 +1443,7 @@ URL:https://portofkalama.com/discover-the-port/board-of-commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-47238c6272fa@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270415T150000Z
 DTEND:20270415T220000Z
 SUMMARY:Phillips 66 - Renton Terminal TTX/DPX
@@ -1359,8 +1453,34 @@ CATEGORIES:Drills & Exercises
 URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-448c8f47f1bd@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270415T180000Z
+DTEND:20270415T200000Z
+SUMMARY:WA Board of Pilotage Commissioners — Public Meeting
+DESCRIPTION:Regular public meeting of the WA Board of Pilotage Commission
+ ers (2027 schedule\, WSR 26-24-055). Source: Marine Exchange of Puget So
+ und https://pilotage.wa.gov/meetings
+CATEGORIES:Committees & Agencies
+LOCATION:2901 Third Ave\, Seattle\, WA (and virtual)
+URL:https://pilotage.wa.gov/meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-db84930c9c3e@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270415T233000Z
+DTEND:20270416T013000Z
+SUMMARY:Seattle Propeller Club — Maritime Mixer (Student Ports Event)
+DESCRIPTION:Maritime Mixer student ports event\, Propeller Club of Puget 
+ Sound. Details and registration: Source: Marine Exchange of Puget Sound 
+ https://www.seattlepropellerclub.org/events
+CATEGORIES:Industry & Community
+LOCATION:See event page
+URL:https://www.seattlepropellerclub.org/events
+END:VEVENT
+BEGIN:VEVENT
 UID:marex-f32c8cd6cc47@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270416T010000Z
 DTEND:20270416T023000Z
 SUMMARY:Port of Anacortes — Regular Commission Meeting
@@ -1373,7 +1493,7 @@ URL:https://www.portofanacortes.com/governance/commission-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-161d9dcdca3f@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270420T170000Z
 DTEND:20270420T190000Z
 SUMMARY:Port of Tacoma — Regular Commission Meeting
@@ -1386,7 +1506,7 @@ URL:https://portal.veconnect.us/p/portoftacoma
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-b765ccae1408@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270426T230000Z
 DTEND:20270427T010000Z
 SUMMARY:Port of Olympia — Commission Meeting
@@ -1400,7 +1520,7 @@ URL:https://portolympia.com/commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-629ad81e80eb@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270427T160000Z
 DTEND:20270427T180000Z
 SUMMARY:Port of Port Angeles — Commission Meeting
@@ -1413,7 +1533,7 @@ URL:https://portofpa.com/about-us/port-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-e8b7bca87c1f@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270427T163000Z
 DTEND:20270427T183000Z
 SUMMARY:Port of Vancouver USA — Commission Meeting
@@ -1426,7 +1546,7 @@ URL:https://www.portvanusa.com/commission/agendas-minutes/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-738fca2281fd@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270427T190000Z
 DTEND:20270427T210000Z
 SUMMARY:Port of Seattle — Commission Meeting
@@ -1440,7 +1560,7 @@ URL:https://meetings.portseattle.org/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-8365899b7325@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270429T003000Z
 DTEND:20270429T023000Z
 SUMMARY:Port of Kalama — Commission Meeting
@@ -1453,7 +1573,7 @@ URL:https://portofkalama.com/discover-the-port/board-of-commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-5982763cdd92@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270504T183000Z
 DTEND:20270504T203000Z
 SUMMARY:Northwest Seaport Alliance — Managing Members Meeting
@@ -1467,7 +1587,7 @@ URL:https://www.nwseaportalliance.com/about-us/governance
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-3ba406bd8e3d@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270507T010000Z
 DTEND:20270507T023000Z
 SUMMARY:Port of Anacortes — Regular Commission Meeting
@@ -1480,7 +1600,7 @@ URL:https://www.portofanacortes.com/governance/commission-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-306e7df138ca@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270507T150000Z
 DTEND:20270507T160000Z
 SUMMARY:Seattle Propeller Club — Seattle Maritime Day Breakfast
@@ -1494,8 +1614,45 @@ LOCATION:Seattle Marriott Waterfront\, 2100 Alaskan Way\, Seattle\, WA 98
 URL:https://www.seattlepropellerclub.org/events
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-a098722af5ff@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270510T230000Z
+DTEND:20270511T010000Z
+SUMMARY:Port of Olympia — Commission Meeting
+DESCRIPTION:Regular Commission Meeting (2nd & 4th Mondays\, 4 PM). Source
+ : Marine Exchange of Puget Sound https://portolympia.com
+CATEGORIES:Port Meetings
+LOCATION:Olympics Room\, 626 Columbia St NW\, Olympia\, WA
+URL:https://portolympia.com
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-121d79cbdbdc@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270511T160000Z
+DTEND:20270511T180000Z
+SUMMARY:Port of Grays Harbor — Commission Meeting
+DESCRIPTION:Regular Commission Meeting. Meets 2nd Tuesday monthly at 9am.
+  Source: Marine Exchange of Puget Sound https://www.portofgraysharbor.co
+ m
+CATEGORIES:Port Meetings
+LOCATION:111 S Wooding St\, Aberdeen\, WA
+URL:https://www.portofgraysharbor.com
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-194a5f26e15c@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270511T160000Z
+DTEND:20270511T180000Z
+SUMMARY:Port of Port Angeles — Commission Meeting
+DESCRIPTION:Regular Commission Meeting. Source: Marine Exchange of Puget 
+ Sound https://portofpa.com/about-us/port-commission/
+CATEGORIES:Port Meetings
+LOCATION:338 W First St\, Port Angeles\, WA
+URL:https://portofpa.com/about-us/port-commission/
+END:VEVENT
+BEGIN:VEVENT
 UID:naces-a9bf2de1d8c1@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270511T160000Z
 DTEND:20270511T200000Z
 SUMMARY:Union Pacific Railroad DPX
@@ -1506,8 +1663,33 @@ LOCATION:Vancouver Lake
 URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-da131f149870@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270511T163000Z
+DTEND:20270511T183000Z
+SUMMARY:Port of Vancouver USA — Commission Meeting
+DESCRIPTION:Regular Commission Meeting. Source: Marine Exchange of Puget 
+ Sound https://www.portvanusa.com/commission/agendas-minutes/
+CATEGORIES:Port Meetings
+LOCATION:3103 NW Lower River Rd\, Vancouver\, WA
+URL:https://www.portvanusa.com/commission/agendas-minutes/
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-c693fc1698e8@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270511T170000Z
+DTEND:20270511T190000Z
+SUMMARY:Puget Sound Harbor Safety Committee — Quarterly Meeting
+DESCRIPTION:PSHSC quarterly meeting. Time and location follow the 2026 pa
+ ttern\; confirm in the meeting notice. Source: Marine Exchange of Puget 
+ Sound https://marexps.com/puget-sound-harbor-safety-committee/
+CATEGORIES:Committees & Agencies
+LOCATION:WA Dept of Ecology NW Regional Office\, Shoreline\, WA (hybrid)
+URL:https://marexps.com/puget-sound-harbor-safety-committee/
+END:VEVENT
+BEGIN:VEVENT
 UID:marexc-396d729a8dab@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270511T180000Z
 SUMMARY:Puget Sound Marine Firefighting Commission — Meeting
 DESCRIPTION:Meeting of the Puget Sound Marine Firefighting Commission. Th
@@ -1519,8 +1701,39 @@ LOCATION:Online (Microsoft Teams)
 URL:https://marexps.com/puget-sound-marine-firefighting-commission/
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-7334ee06da16@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270511T190000Z
+DTEND:20270511T210000Z
+SUMMARY:Port of Seattle — Commission Meeting
+DESCRIPTION:Regular Commission Meeting (2nd & 4th Tuesdays\; location alt
+ ernates Pier 69 / SEA Airport\, confirm in notice). Source: Marine Excha
+ nge of Puget Sound https://meetings.portseattle.org/
+CATEGORIES:Port Meetings
+LOCATION:Pier 69\, 2711 Alaskan Way\, Seattle\, WA
+URL:https://meetings.portseattle.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-b01500ab5964@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270512T010000Z
+DTEND:20270512T023000Z
+SUMMARY:Seattle Maritime Academy — Information Session & Tour
+DESCRIPTION:Tour of Seattle Central College's Seattle Maritime Academy fa
+ cility in Ballard\, with an information session covering college and U.S
+ . Coast Guard application requirements\, what to expect once enrolled\, 
+ internships and certifications\, and time for questions. RSVP required. 
+ Details and registration: Direct booking for this session: Source: Marin
+ e Exchange of Puget Sound https://maritime.seattlecentral.edu/tours-and-
+ information
+CATEGORIES:Industry & Community
+LOCATION:Seattle Maritime Academy\, 4455 Shilshole Ave NW\, Seattle\, WA 
+ 98107
+URL:https://maritime.seattlecentral.edu/tours-and-information
+END:VEVENT
+BEGIN:VEVENT
 UID:naces-10c9d935e7bb@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270512T150000Z
 DTEND:20270512T230000Z
 SUMMARY:Kinder Morgan OR WCD
@@ -1533,7 +1746,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-627196bc2f76@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270512T150000Z
 DTEND:20270513T000000Z
 SUMMARY:Union Pacific Railroad WCD
@@ -1545,8 +1758,147 @@ LOCATION:Vancouver Lake
 URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-216395675b27@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270513T003000Z
+DTEND:20270513T023000Z
+SUMMARY:Port of Kalama — Commission Meeting
+DESCRIPTION:Regular Commission Meeting. Meets 2nd & 4th Wednesdays at 5:3
+ 0pm. Source: Marine Exchange of Puget Sound https://portofkalama.com
+CATEGORIES:Port Meetings
+LOCATION:110 W Marine Dr\, Kalama\, WA 98625
+URL:https://portofkalama.com
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-2b0f6d381014@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270522
+SUMMARY:WPPA — 2027 Spring Meeting
+DESCRIPTION:WPPA Spring Meeting\, noon May 19 to noon May 21. Registratio
+ n and agenda posted 8 weeks prior. Source: Marine Exchange of Puget Soun
+ d https://www.washingtonports.org/events/
+CATEGORIES:Industry & Community
+LOCATION:Historic Davenport Hotel\, 10 S Post St\, Spokane\, WA
+URL:https://www.washingtonports.org/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-532e0b82b092@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:Anacortes Boat & Yacht Show 2027
+DESCRIPTION:Northwest Marine Trade Association's Anacortes Boat & Yacht S
+ how. Source: Marine Exchange of Puget Sound https://AnacortesBoatandYach
+ tShow.com
+CATEGORIES:Industry & Community
+LOCATION:Cap Sante Marina\, Anacortes\, WA
+URL:https://AnacortesBoatandYachtShow.com
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-b00e3af98a11@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270520T180000Z
+DTEND:20270520T200000Z
+SUMMARY:WA Board of Pilotage Commissioners — Public Meeting
+DESCRIPTION:Regular public meeting of the WA Board of Pilotage Commission
+ ers (2027 schedule\, WSR 26-24-055). Source: Marine Exchange of Puget So
+ und https://pilotage.wa.gov/meetings
+CATEGORIES:Committees & Agencies
+LOCATION:2901 Third Ave\, Seattle\, WA (and virtual)
+URL:https://pilotage.wa.gov/meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-41c69fa38152@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270521T010000Z
+DTEND:20270521T023000Z
+SUMMARY:Port of Anacortes — Regular Commission Meeting
+DESCRIPTION:Regular Commission Meeting. Meets 1st and 3rd Thursdays at 6:
+ 00 PM. Source: Marine Exchange of Puget Sound https://www.portofanacorte
+ s.com/governance/commission-meetings/
+CATEGORIES:Port Meetings
+LOCATION:317 Commercial Ave\, Anacortes\, WA
+URL:https://www.portofanacortes.com/governance/commission-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-8114ce6b8220@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270524T230000Z
+DTEND:20270525T010000Z
+SUMMARY:Port of Olympia — Commission Meeting
+DESCRIPTION:Regular Commission Meeting (2nd & 4th Mondays\, 4 PM). Source
+ : Marine Exchange of Puget Sound https://portolympia.com
+CATEGORIES:Port Meetings
+LOCATION:Olympics Room\, 626 Columbia St NW\, Olympia\, WA
+URL:https://portolympia.com
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-b1bd82f3c2fb@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270525T160000Z
+DTEND:20270525T180000Z
+SUMMARY:Port of Port Angeles — Commission Meeting
+DESCRIPTION:Regular Commission Meeting. Source: Marine Exchange of Puget 
+ Sound https://portofpa.com/about-us/port-commission/
+CATEGORIES:Port Meetings
+LOCATION:338 W First St\, Port Angeles\, WA
+URL:https://portofpa.com/about-us/port-commission/
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-adfceb8c00c2@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270525T163000Z
+DTEND:20270525T183000Z
+SUMMARY:Port of Vancouver USA — Commission Meeting
+DESCRIPTION:Regular Commission Meeting. Source: Marine Exchange of Puget 
+ Sound https://www.portvanusa.com/commission/agendas-minutes/
+CATEGORIES:Port Meetings
+LOCATION:3103 NW Lower River Rd\, Vancouver\, WA
+URL:https://www.portvanusa.com/commission/agendas-minutes/
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-cb0c6316e9b5@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270525T190000Z
+DTEND:20270525T210000Z
+SUMMARY:Port of Seattle — Commission Meeting
+DESCRIPTION:Regular Commission Meeting (2nd & 4th Tuesdays\; location alt
+ ernates Pier 69 / SEA Airport\, confirm in notice). Source: Marine Excha
+ nge of Puget Sound https://meetings.portseattle.org/
+CATEGORIES:Port Meetings
+LOCATION:Pier 69\, 2711 Alaskan Way\, Seattle\, WA
+URL:https://meetings.portseattle.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-5082c097e149@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270527T003000Z
+DTEND:20270527T023000Z
+SUMMARY:Port of Kalama — Commission Meeting
+DESCRIPTION:Regular Commission Meeting. Meets 2nd & 4th Wednesdays at 5:3
+ 0pm. Source: Marine Exchange of Puget Sound https://portofkalama.com
+CATEGORIES:Port Meetings
+LOCATION:110 W Marine Dr\, Kalama\, WA 98625
+URL:https://portofkalama.com
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-d416370a25e8@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270601T183000Z
+DTEND:20270601T203000Z
+SUMMARY:Northwest Seaport Alliance — Managing Members Meeting
+DESCRIPTION:Regular Managing Members meeting (1st Tuesday monthly). Locat
+ ion and time confirmed in each notice. Source: Marine Exchange of Puget 
+ Sound https://www.nwseaportalliance.com/about-us/governance
+CATEGORIES:Port Meetings
+LOCATION:Alternates Tacoma / SEA Conference Center (confirm in meeting no
+ tice)
+URL:https://www.nwseaportalliance.com/about-us/governance
+END:VEVENT
+BEGIN:VEVENT
 UID:marex-2ecd6a93f8a1@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:MXPS John Veentjer Youth Maritime Scholarship Fundraiser
@@ -1556,8 +1908,76 @@ CATEGORIES:Industry & Community
 URL:https://marexps.com/wa-maritime-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:marex-9fc2a6fd84d6@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270608T160000Z
+DTEND:20270608T180000Z
+SUMMARY:Port of Grays Harbor — Commission Meeting
+DESCRIPTION:Regular Commission Meeting. Meets 2nd Tuesday monthly at 9am.
+  Source: Marine Exchange of Puget Sound https://www.portofgraysharbor.co
+ m
+CATEGORIES:Port Meetings
+LOCATION:111 S Wooding St\, Aberdeen\, WA
+URL:https://www.portofgraysharbor.com
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-2336cf42d37d@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270608T160000Z
+DTEND:20270608T180000Z
+SUMMARY:Port of Port Angeles — Commission Meeting
+DESCRIPTION:Regular Commission Meeting. Source: Marine Exchange of Puget 
+ Sound https://portofpa.com/about-us/port-commission/
+CATEGORIES:Port Meetings
+LOCATION:338 W First St\, Port Angeles\, WA
+URL:https://portofpa.com/about-us/port-commission/
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-ba4414287dcd@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270608T163000Z
+DTEND:20270608T183000Z
+SUMMARY:Port of Vancouver USA — Commission Meeting
+DESCRIPTION:Regular Commission Meeting. Source: Marine Exchange of Puget 
+ Sound https://www.portvanusa.com/commission/agendas-minutes/
+CATEGORIES:Port Meetings
+LOCATION:3103 NW Lower River Rd\, Vancouver\, WA
+URL:https://www.portvanusa.com/commission/agendas-minutes/
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-a294e907b78f@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270608T190000Z
+DTEND:20270608T210000Z
+SUMMARY:Port of Seattle — Commission Meeting
+DESCRIPTION:Regular Commission Meeting (2nd & 4th Tuesdays\; location alt
+ ernates Pier 69 / SEA Airport\, confirm in notice). Source: Marine Excha
+ nge of Puget Sound https://meetings.portseattle.org/
+CATEGORIES:Port Meetings
+LOCATION:Pier 69\, 2711 Alaskan Way\, Seattle\, WA
+URL:https://meetings.portseattle.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:marex-bf83ed97340b@wsmcoop.org
+DTSTAMP:20261210T031706Z
+DTSTART:20270609T010000Z
+DTEND:20270609T023000Z
+SUMMARY:Seattle Maritime Academy — Information Session & Tour
+DESCRIPTION:Tour of Seattle Central College's Seattle Maritime Academy fa
+ cility in Ballard\, with an information session covering college and U.S
+ . Coast Guard application requirements\, what to expect once enrolled\, 
+ internships and certifications\, and time for questions. RSVP required. 
+ Details and registration: Direct booking for this session: Source: Marin
+ e Exchange of Puget Sound https://maritime.seattlecentral.edu/tours-and-
+ information
+CATEGORIES:Industry & Community
+LOCATION:Seattle Maritime Academy\, 4455 Shilshole Ave NW\, Seattle\, WA 
+ 98107
+URL:https://maritime.seattlecentral.edu/tours-and-information
+END:VEVENT
+BEGIN:VEVENT
 UID:naces-2fa9aa1edaee@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270614T200000Z
 DTEND:20270615T000000Z
 SUMMARY:Phillips 66- Moses Lake TTX
@@ -1568,7 +1988,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-fbdbaabb8ffc@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270615T150000Z
 DTEND:20270615T190000Z
 SUMMARY:Phillips 66- Moses Lake DPX
@@ -1579,7 +1999,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-04a4022df7fe@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270616T200000Z
 DTEND:20270617T000000Z
 SUMMARY:Phillips 66- Spokane TTX
@@ -1590,7 +2010,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-f58a316ffaea@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270617T150000Z
 DTEND:20270617T190000Z
 SUMMARY:Phillips 66- Spokane DPX
@@ -1601,7 +2021,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-a522bdeadc19@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270623T190000Z
 DTEND:20270624T230000Z
 SUMMARY:Phillips 66 - Portland Terminal OR WCD
@@ -1614,7 +2034,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-d1ab47941193@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270728T150000Z
 DTEND:20270728T200000Z
 SUMMARY:TLP/SeaPort Terminal - DPX
@@ -1625,7 +2045,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marexc-9fddc98bb80f@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270913T180000Z
 SUMMARY:Puget Sound Marine Firefighting Commission — Meeting
 DESCRIPTION:Meeting of the Puget Sound Marine Firefighting Commission. Th
@@ -1638,7 +2058,7 @@ URL:https://marexps.com/puget-sound-marine-firefighting-commission/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-f62bd22609e8@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270915T190000Z
 DTEND:20270915T230000Z
 SUMMARY:Phillips 66 Refinery WCD Reactive Phase
@@ -1651,7 +2071,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-34df70c664ea@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270916T150000Z
 DTEND:20270916T230000Z
 SUMMARY:Phillips 66 Refinery WCD
@@ -1664,7 +2084,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-61fc6b78f34f@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270923T140000Z
 DTEND:20270923T230000Z
 SUMMARY:HF Sinclair WCD
@@ -1676,7 +2096,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marex-325bd5bd5628@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20270923T180000Z
 DTEND:20270923T203000Z
 SUMMARY:MXPS Annual Meeting
@@ -1689,7 +2109,7 @@ URL:https://marexps.com/wa-maritime-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-5014d27e806c@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20271005T150000Z
 DTEND:20271005T200000Z
 SUMMARY:TLP/SeaPort Terminal TTX
@@ -1700,7 +2120,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-8c9f9e57076d@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20271014T150000Z
 DTEND:20271014T230000Z
 SUMMARY:Tacoma Rail WCD
@@ -1711,7 +2131,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:wsmc-50ecaa871498@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271020
 SUMMARY:WSMC 2027 Preparedness Conference: HAZWOPER Refresher
@@ -1724,7 +2144,7 @@ URL:https://www.wsmcoop.org/2026-seminar
 END:VEVENT
 BEGIN:VEVENT
 UID:wsmc-a9933d3d66e1@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
 SUMMARY:WSMC 2027 Preparedness Conference: Training Day\, Evening Recepti
@@ -1738,7 +2158,7 @@ URL:https://www.wsmcoop.org/2026-seminar
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-de0918713932@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20271020T150000Z
 DTEND:20271020T230000Z
 SUMMARY:Tidewater - WCD Drill Training
@@ -1751,7 +2171,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:wsmc-999f619421d5@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
 SUMMARY:WSMC 2027 Preparedness Conference: Conference Day
@@ -1764,7 +2184,7 @@ URL:https://www.wsmcoop.org/2026-seminar
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-d98b36f6252f@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20271021T140000Z
 DTEND:20271022T000000Z
 SUMMARY:Tidewater WCD
@@ -1777,7 +2197,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-22aff6888a59@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20271028T150000Z
 DTEND:20271028T230000Z
 SUMMARY:BP Cherry Point TTX
@@ -1789,7 +2209,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:wsmc-f6a30cc048f3@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271105
 SUMMARY:WSMC 2027 Worst Case Tabletop Exercise
@@ -1801,7 +2221,7 @@ URL:https://www.wsmcoop.org
 END:VEVENT
 BEGIN:VEVENT
 UID:naces-598244d86549@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20271109T160000Z
 DTEND:20271109T210000Z
 SUMMARY:Phillips 66- Moses Lake DPX
@@ -1813,7 +2233,7 @@ URL:https://apps.ecology.wa.gov/naces/
 END:VEVENT
 BEGIN:VEVENT
 UID:marexc-06efb8175f83@wsmcoop.org
-DTSTAMP:20261209T113918Z
+DTSTAMP:20261210T031706Z
 DTSTART:20271109T190000Z
 SUMMARY:Puget Sound Marine Firefighting Commission — Meeting
 DESCRIPTION:Meeting of the Puget Sound Marine Firefighting Commission. Th
