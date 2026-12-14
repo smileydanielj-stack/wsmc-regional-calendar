@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T04:38:01+00:00",
+ "generated": "2026-12-14T03:50:35+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -29,20 +29,6 @@
   }
  },
  "events": [
-  {
-   "id": "marex-9e7056315003",
-   "title": "Port of Bellingham — Holiday Port 2026",
-   "start": "2026-12-06T11:00-08:00",
-   "end": "2026-12-06T17:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "Bellingham Cruise Terminal, 355 Harris Ave, Bellingham, WA 98225",
-   "notes": "Holiday Port community event (day 2).",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.portofbellingham.com/calendar.aspx"
-  },
   {
    "id": "naces-b06bc31c5507",
    "title": "Coleman Oil Company Mobile TTX",
