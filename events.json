@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T03:50:35+00:00",
+ "generated": "2026-12-15T10:08:22+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -11,7 +11,7 @@
  "sources": {
   "naces": {
    "ok": true,
-   "count": 155
+   "count": 157
   },
   "marex": {
    "ok": true,
@@ -22,9 +22,7 @@
    "count": 7
   },
   "rrt10": {
-   "ok": false,
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
-   "stale": true,
+   "ok": true,
    "count": 0
   }
  },
@@ -296,20 +294,6 @@
    "url": "https://apps.ecology.wa.gov/naces/"
   },
   {
-   "id": "naces-df976c5b78e8",
-   "title": "Pacific Function Fluids Mobile DPX",
-   "start": "2026-12-15T08:00-08:00",
-   "end": "2026-12-15T10:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
    "id": "naces-2a18a6a96ad8",
    "title": "Shell Pipeline Company DPX",
    "start": "2026-12-15T09:00-08:00",
@@ -464,6 +448,20 @@
    "url": "https://www.portofanacortes.com/governance/commission-meetings/"
   },
   {
+   "id": "naces-b46273950306",
+   "title": "Pacific Function Fluids Mobile DPX",
+   "start": "2026-12-18T08:00-08:00",
+   "end": "2026-12-18T10:00-08:00",
+   "allDay": false,
+   "category": "drill",
+   "subtype": "Deployment",
+   "location": "",
+   "notes": "",
+   "source": "naces",
+   "sourceLabel": "WA Ecology NACES",
+   "url": "https://apps.ecology.wa.gov/naces/"
+  },
+  {
    "id": "marex-fe2adefdbddb",
    "title": "Port of Port Angeles — Commission Meeting",
    "start": "2026-12-22T09:00-08:00",
@@ -490,6 +488,20 @@
    "source": "marex",
    "sourceLabel": "Marine Exchange of Puget Sound",
    "url": "https://www.portvanusa.com/commission/agendas-minutes/"
+  },
+  {
+   "id": "naces-9c23f0378dc1",
+   "title": "NRCES",
+   "start": "2026-12-22T11:00-08:00",
+   "end": "2026-12-22T13:00-08:00",
+   "allDay": false,
+   "category": "drill",
+   "subtype": "Table Top",
+   "location": "9520 10th Ave S Seattle, WA 98108",
+   "notes": "",
+   "source": "naces",
+   "sourceLabel": "WA Ecology NACES",
+   "url": "https://apps.ecology.wa.gov/naces/"
   },
   {
    "id": "marex-25e2c492a2cc",
