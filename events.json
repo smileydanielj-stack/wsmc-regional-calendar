@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T10:08:22+00:00",
+ "generated": "2026-12-15T19:38:09+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -11,7 +11,7 @@
  "sources": {
   "naces": {
    "ok": true,
-   "count": 157
+   "count": 158
   },
   "marex": {
    "ok": true,
@@ -2277,6 +2277,20 @@
    "subtype": "Table Top",
    "location": "",
    "notes": "",
+   "source": "naces",
+   "sourceLabel": "WA Ecology NACES",
+   "url": "https://apps.ecology.wa.gov/naces/"
+  },
+  {
+   "id": "naces-711a06b58bb7",
+   "title": "Marathon Petroleum",
+   "start": "2027-10-07T08:00-07:00",
+   "end": "2027-10-07T16:00-07:00",
+   "allDay": false,
+   "category": "drill",
+   "subtype": "Worst-case Table Top",
+   "location": "Port Angeles, WA",
+   "notes": "WA ECY, OR DEQ, USCG/EPA, WA F&W, US F&W, FOS Coordinator, SOS Coordinator, PIO(JIC), Trustee Agency Environment Unit, Wildlife Response presence requested",
    "source": "naces",
    "sourceLabel": "WA Ecology NACES",
    "url": "https://apps.ecology.wa.gov/naces/"
