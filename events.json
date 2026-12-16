@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:38:09+00:00",
+ "generated": "2026-12-16T05:59:43+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -11,7 +11,7 @@
  "sources": {
   "naces": {
    "ok": true,
-   "count": 158
+   "count": 159
   },
   "marex": {
    "ok": true,
@@ -27,104 +27,6 @@
   }
  },
  "events": [
-  {
-   "id": "naces-b06bc31c5507",
-   "title": "Coleman Oil Company Mobile TTX",
-   "start": "2026-12-08T09:00-08:00",
-   "end": "2026-12-08T16:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Table Top",
-   "location": "Spokane, WA",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "marex-913b206176cc",
-   "title": "Port of Grays Harbor — Commission Meeting",
-   "start": "2026-12-08T09:00-08:00",
-   "end": "2026-12-08T11:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "",
-   "notes": "Regular Commission Meeting. Meets 2nd Tuesday monthly at 9am.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.portofgraysharbor.com/commission"
-  },
-  {
-   "id": "marex-f5f9eeedec04",
-   "title": "Port of Port Angeles — Commission Meeting",
-   "start": "2026-12-08T09:00-08:00",
-   "end": "2026-12-08T11:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "",
-   "notes": "Regular Commission Meeting.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://portofpa.com/about-us/port-commission/"
-  },
-  {
-   "id": "marex-086a7e1ec33c",
-   "title": "Port of Vancouver USA — Commission Meeting",
-   "start": "2026-12-08T09:30-08:00",
-   "end": "2026-12-08T11:30-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "",
-   "notes": "Regular Commission Meeting.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.portvanusa.com/commission/agendas-minutes/"
-  },
-  {
-   "id": "marex-272e1224714d",
-   "title": "Port of Tacoma — Free Public Bus Tour",
-   "start": "2026-12-08T10:00-08:00",
-   "end": "2026-12-08T12:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "Fabulich Center, 3600 Port of Tacoma Rd, Tacoma, WA 98424",
-   "notes": "Free two-hour bus tour of the Port and Tacoma Tideflats. Reservations required; photo ID for passengers over 17. Details and reservations:",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.portoftacoma.com/events/free-public-bus-tour-8"
-  },
-  {
-   "id": "marex-1b4966ae8d11",
-   "title": "Port of Seattle — Commission Meeting",
-   "start": "2026-12-08T12:00-08:00",
-   "end": "2026-12-08T14:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "",
-   "notes": "Regular Commission Meeting.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://meetings.portseattle.org/"
-  },
-  {
-   "id": "marex-63a3c32791f9",
-   "title": "Seattle Maritime Academy — Information Session & Tour",
-   "start": "2026-12-08T18:00-08:00",
-   "end": "2026-12-08T19:30-08:00",
-   "allDay": false,
-   "category": "industry",
-   "subtype": "",
-   "location": "Seattle Maritime Academy, 4455 Shilshole Ave NW, Seattle, WA 98107",
-   "notes": "Tour of Seattle Central College's Seattle Maritime Academy facility in Ballard, with an information session covering college and U.S. Coast Guard application requirements, what to expect once enrolled, internships and certifications, and time for questions. RSVP required. Details and registration: Direct booking for this session:",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://maritime.seattlecentral.edu/tours-and-information"
-  },
   {
    "id": "marex-3c14f0555792",
    "title": "WPPA Winter Meeting (formerly Annual Meeting)",
@@ -476,6 +378,20 @@
    "url": "https://portofpa.com/about-us/port-commission/"
   },
   {
+   "id": "naces-00f8bffd3e0a",
+   "title": "Wilcox + Flegel",
+   "start": "2026-12-22T09:00-08:00",
+   "end": "2026-12-22T13:00-08:00",
+   "allDay": false,
+   "category": "drill",
+   "subtype": "Deployment",
+   "location": "510 Marine Drive Astoria, OR",
+   "notes": "",
+   "source": "naces",
+   "sourceLabel": "WA Ecology NACES",
+   "url": "https://apps.ecology.wa.gov/naces/"
+  },
+  {
    "id": "marex-c33713e74c92",
    "title": "Port of Vancouver USA — Commission Meeting",
    "start": "2026-12-22T09:30-08:00",
@@ -490,8 +406,8 @@
    "url": "https://www.portvanusa.com/commission/agendas-minutes/"
   },
   {
-   "id": "naces-9c23f0378dc1",
-   "title": "NRCES",
+   "id": "naces-4ff4153bb75f",
+   "title": "NRCES Mobile TTX",
    "start": "2026-12-22T11:00-08:00",
    "end": "2026-12-22T13:00-08:00",
    "allDay": false,
