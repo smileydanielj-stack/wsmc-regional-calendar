@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T05:59:43+00:00",
+ "generated": "2026-12-17T06:04:30+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -40,48 +40,6 @@
    "source": "marex",
    "sourceLabel": "Marine Exchange of Puget Sound",
    "url": "https://www.washingtonports.org/events/"
-  },
-  {
-   "id": "naces-3bc06629e784",
-   "title": "REG Grays Harbor TTX",
-   "start": "2026-12-09T08:00-08:00",
-   "end": "2026-12-09T16:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Table Top",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "marex-cb5331387b33",
-   "title": "WA Ecology — Natural Resource Damage Assessment (RDA) Committee",
-   "start": "2026-12-09T13:00-08:00",
-   "end": "2026-12-09T15:00-08:00",
-   "allDay": false,
-   "category": "regulatory",
-   "subtype": "",
-   "location": "Ecology HQ, Room R1S-16, 300 Desmond Dr SE, Lacey, WA (and online)",
-   "notes": "Monthly RDA Committee meeting, open to the public. Details and online link:",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://ecology.wa.gov/events/spills/natural-resource-damage-assessment-committee/december-2026"
-  },
-  {
-   "id": "marex-7cf13291c418",
-   "title": "Port of Kalama — Commission Meeting",
-   "start": "2026-12-09T17:30-08:00",
-   "end": "2026-12-09T19:30-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "",
-   "notes": "Regular Commission Meeting. Meets 2nd & 4th Wednesdays at 5:30pm.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://portofkalama.com/discover-the-port/board-of-commissioners/"
   },
   {
    "id": "naces-429c9c2c7f0a",
