@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:44:50+00:00",
+ "generated": "2026-12-19T05:25:39+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -27,34 +27,6 @@
   }
  },
  "events": [
-  {
-   "id": "marex-3c14f0555792",
-   "title": "WPPA Winter Meeting (formerly Annual Meeting)",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "allDay": true,
-   "category": "industry",
-   "subtype": "",
-   "location": "Hilton Vancouver, 301 W 6th St, Vancouver, WA",
-   "notes": "WPPA Winter Meeting (formerly the Annual Meeting). Event registration and agenda information posted 8 weeks prior.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.washingtonports.org/events/"
-  },
-  {
-   "id": "marex-65b55fe53052",
-   "title": "WDFW Fish & Wildlife Commission Meeting",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "allDay": true,
-   "category": "regulatory",
-   "subtype": "",
-   "location": "Web conference",
-   "notes": "Fish & Wildlife Commission meeting (web conference). Agendas:",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://wdfw.wa.gov/about/commission/meetings/2026"
-  },
   {
    "id": "naces-726c21d3305c",
    "title": "Coleman Oil Company Mobile GRP DPX",
