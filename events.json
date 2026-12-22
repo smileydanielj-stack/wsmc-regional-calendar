@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:08:49+00:00",
+ "generated": "2026-12-22T06:49:43+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -27,48 +27,6 @@
   }
  },
  "events": [
-  {
-   "id": "naces-726c21d3305c",
-   "title": "Coleman Oil Company Mobile GRP DPX",
-   "start": "2026-12-14T08:00-08:00",
-   "end": "2026-12-14T16:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment-GRP",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-ac880e93053c",
-   "title": "Phillips 66 Ferndale Refinery DPX",
-   "start": "2026-12-14T09:00-08:00",
-   "end": "2026-12-14T13:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment",
-   "location": "3901 Unick Rd Ferndale, WA",
-   "notes": "Wa DOE presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "marex-9bf169a2a7c9",
-   "title": "Port of Olympia — Commission Meeting",
-   "start": "2026-12-14T16:00-08:00",
-   "end": "2026-12-14T18:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "Olympics Room, 626 Columbia St NW, Suite 1B, Olympia, WA 98501",
-   "notes": "Regular Commission Meeting (2nd & 4th Mondays, 4 PM).",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://portolympia.com/commission/"
-  },
   {
    "id": "naces-fc83e1cac9f2",
    "title": "Coleman Oil Company Mobile GRP DPX",
