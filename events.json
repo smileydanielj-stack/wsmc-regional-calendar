@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T06:49:43+00:00",
+ "generated": "2026-12-23T06:12:56+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -27,90 +27,6 @@
   }
  },
  "events": [
-  {
-   "id": "naces-fc83e1cac9f2",
-   "title": "Coleman Oil Company Mobile GRP DPX",
-   "start": "2026-12-15T08:00-08:00",
-   "end": "2026-12-15T16:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment-GRP",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-2a18a6a96ad8",
-   "title": "Shell Pipeline Company DPX",
-   "start": "2026-12-15T09:00-08:00",
-   "end": "2026-12-15T14:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "marex-f778c92de5cd",
-   "title": "Port of Tacoma — Regular Commission Meeting",
-   "start": "2026-12-15T10:00-08:00",
-   "end": "2026-12-15T12:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "Fabulich Center, 3600 Port of Tacoma Rd, Tacoma, WA 98424",
-   "notes": "Regular Commission Meeting.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.portoftacoma.com/commission-meetings"
-  },
-  {
-   "id": "marex-46c6ed18f91a",
-   "title": "Port of Everett — Special Commission Meeting (Hybrid)",
-   "start": "2026-12-15T12:00-08:00",
-   "end": "2026-12-15T14:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "Port of Everett, 1205 Craftsman Way, Everett, WA 98201",
-   "notes": "Special Commission Meeting (hybrid). The regular Dec 1 and Dec 8 meetings are cancelled.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.portofeverett.com/calendar.php"
-  },
-  {
-   "id": "marex-9a1d904fd16a",
-   "title": "Port of Seattle — Commission Meeting",
-   "start": "2026-12-15T12:00-08:00",
-   "end": "2026-12-15T14:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "",
-   "notes": "Regular Commission Meeting.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://meetings.portseattle.org/"
-  },
-  {
-   "id": "marex-42a1523a895e",
-   "title": "Port of Bellingham — Commission Meeting",
-   "start": "2026-12-15T16:00-08:00",
-   "end": "2026-12-15T18:00-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "Port Commission Chambers, 1801 Roeder Ave, Bellingham, WA",
-   "notes": "Board of Commissioners Open Public Meeting.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.portofbellingham.com/calendar.aspx"
-  },
   {
    "id": "naces-dd39d1dd19e8",
    "title": "PetroCard Mobile DPX",
