@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T06:20:45+00:00",
+ "generated": "2026-12-25T06:23:09+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -27,62 +27,6 @@
   }
  },
  "events": [
-  {
-   "id": "marex-71006ac3df06",
-   "title": "USCG Sector Columbia River — ITV Industry Day",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "allDay": true,
-   "category": "regulatory",
-   "subtype": "",
-   "location": "Portland, OR (see event page)",
-   "notes": "U.S. Coast Guard Sector Columbia River industry day for Pacific Northwest towing vessel operators. Details via AWO:",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533887738916503552/"
-  },
-  {
-   "id": "naces-ae3d682443a2",
-   "title": "Maxum Petroleum GRP DPX",
-   "start": "2026-12-17T11:00-08:00",
-   "end": "2026-12-17T15:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment-GRP",
-   "location": "Maxum - Pier 15",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "marex-ebfbfeb7de18",
-   "title": "Seattle Propeller Club — Holiday Luncheon & Raffle",
-   "start": "2026-12-17T11:00-08:00",
-   "end": "2026-12-17T13:00-08:00",
-   "allDay": false,
-   "category": "industry",
-   "subtype": "",
-   "location": "See event page",
-   "notes": "Propeller Club of Puget Sound holiday luncheon and raffle. Raffle ticket sales end Dec 11. Details and registration:",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.seattlepropellerclub.org/events"
-  },
-  {
-   "id": "marex-36f7f10d271f",
-   "title": "Port of Anacortes — Regular Commission Meeting",
-   "start": "2026-12-17T18:00-08:00",
-   "end": "2026-12-17T19:30-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "",
-   "notes": "Regular Commission Meeting. Meets 1st and 3rd Thursdays at 6:00 PM.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://www.portofanacortes.com/governance/commission-meetings/"
-  },
   {
    "id": "naces-b46273950306",
    "title": "Pacific Function Fluids Mobile DPX",
