@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:46:08+00:00",
+ "generated": "2026-12-31T06:44:53+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -11,7 +11,7 @@
  "sources": {
   "naces": {
    "ok": true,
-   "count": 167
+   "count": 168
   },
   "marex": {
    "ok": true,
@@ -27,20 +27,6 @@
   }
  },
  "events": [
-  {
-   "id": "marex-25e2c492a2cc",
-   "title": "Port of Kalama — Commission Meeting",
-   "start": "2026-12-23T17:30-08:00",
-   "end": "2026-12-23T19:30-08:00",
-   "allDay": false,
-   "category": "port",
-   "subtype": "",
-   "location": "",
-   "notes": "Regular Commission Meeting. Meets 2nd & 4th Wednesdays at 5:30pm.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://portofkalama.com/discover-the-port/board-of-commissioners/"
-  },
   {
    "id": "naces-dc83afa6c801",
    "title": "BNSF Railway Company DPX",
@@ -1731,6 +1717,20 @@
    "subtype": "Deployment",
    "location": "",
    "notes": "",
+   "source": "naces",
+   "sourceLabel": "WA Ecology NACES",
+   "url": "https://apps.ecology.wa.gov/naces/"
+  },
+  {
+   "id": "naces-ba5f27384c09",
+   "title": "Navy Region Northwest",
+   "start": "2027-08-11T08:00-07:00",
+   "end": "2027-08-12T17:00-07:00",
+   "allDay": false,
+   "category": "drill",
+   "subtype": "Worst-case Table Top",
+   "location": "TBD",
+   "notes": "FOS Coordinator, SOS Coordinator, PIO(JIC), Wildlife Response presence requested",
    "source": "naces",
    "sourceLabel": "WA Ecology NACES",
    "url": "https://apps.ecology.wa.gov/naces/"
