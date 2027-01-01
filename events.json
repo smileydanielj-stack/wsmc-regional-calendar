@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:44:53+00:00",
+ "generated": "2027-01-01T07:10:56+00:00",
  "timezone": "America/Los_Angeles",
  "categories": {
   "wsmc": "WSMC",
@@ -11,7 +11,7 @@
  "sources": {
   "naces": {
    "ok": true,
-   "count": 168
+   "count": 138
   },
   "marex": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "committees": {
    "ok": true,
-   "count": 7
+   "count": 11
   },
   "rrt10": {
    "ok": true,
@@ -378,6 +378,20 @@
    "url": "https://portolympia.com/commission/"
   },
   {
+   "id": "marexc-d22241558557",
+   "title": "Puget Sound Harbor Safety Committee — Quarterly Meeting",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "allDay": true,
+   "category": "regulatory",
+   "subtype": "",
+   "location": "",
+   "notes": "Date listed in the committee's 2027 meeting archive. Time and location are posted on the committee page closer to the meeting. Open to the public.",
+   "source": "marex-committee",
+   "sourceLabel": "Marine Exchange of Puget Sound",
+   "url": "https://marexps.com/puget-sound-harbor-safety-committee/"
+  },
+  {
    "id": "marex-05ab5363771f",
    "title": "Port of Grays Harbor — Commission Meeting",
    "start": "2027-02-09T09:00-08:00",
@@ -418,20 +432,6 @@
    "source": "marex",
    "sourceLabel": "Marine Exchange of Puget Sound",
    "url": "https://www.portvanusa.com/commission/agendas-minutes/"
-  },
-  {
-   "id": "marex-4ae1f52bc13d",
-   "title": "Puget Sound Harbor Safety Committee — Quarterly Meeting",
-   "start": "2027-02-09T10:00-08:00",
-   "end": "2027-02-09T12:00-08:00",
-   "allDay": false,
-   "category": "regulatory",
-   "subtype": "",
-   "location": "WA Dept of Ecology NW Regional Office, Shoreline, WA (hybrid)",
-   "notes": "PSHSC quarterly meeting. Time and location follow the 2026 pattern; confirm in the meeting notice.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://marexps.com/puget-sound-harbor-safety-committee/"
   },
   {
    "id": "marexc-0cf04f5cea2b",
@@ -616,20 +616,6 @@
    "url": "https://www.nwseaportalliance.com/about-us/governance"
   },
   {
-   "id": "naces-3a0f350e6200",
-   "title": "ECY Spills IMT TTX Training",
-   "start": "2027-03-04T08:00-08:00",
-   "end": "2027-03-04T16:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "",
-   "notes": "SOS Coordinator, PIO(JIC), Trustee Agency Environment Unit presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
    "id": "marex-abdef87d1978",
    "title": "Port of Anacortes — Regular Commission Meeting",
    "start": "2027-03-04T18:00-08:00",
@@ -728,20 +714,6 @@
    "url": "https://maritime.seattlecentral.edu/tours-and-information"
   },
   {
-   "id": "naces-ad1249d16e94",
-   "title": "TLP/SeaPort Terminal -DPX",
-   "start": "2027-03-10T07:00-08:00",
-   "end": "2027-03-10T13:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
    "id": "marex-89d4d8622b6e",
    "title": "Port of Kalama — Commission Meeting",
    "start": "2027-03-10T17:30-08:00",
@@ -754,20 +726,6 @@
    "source": "marex",
    "sourceLabel": "Marine Exchange of Puget Sound",
    "url": "https://portofkalama.com/discover-the-port/board-of-commissioners/"
-  },
-  {
-   "id": "naces-96a199d318f2",
-   "title": "ECY Spills IMT TTX",
-   "start": "2027-03-11T08:00-08:00",
-   "end": "2027-03-11T16:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "",
-   "notes": "SOS Coordinator, PIO(JIC), Trustee Agency Environment Unit presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
   },
   {
    "id": "marex-2ea9ca436b36",
@@ -938,20 +896,6 @@
    "url": "https://portolympia.com/commission/"
   },
   {
-   "id": "naces-df47b876822a",
-   "title": "Oregon OEM",
-   "start": "2027-04-13T01:00-07:00",
-   "end": "2027-04-15T01:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Table Top",
-   "location": "SunRiver, Oregon",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
    "id": "marex-8285f09b2a47",
    "title": "Port of Grays Harbor — Commission Meeting",
    "start": "2027-04-13T09:00-07:00",
@@ -1022,20 +966,6 @@
    "url": "https://maritime.seattlecentral.edu/tours-and-information"
   },
   {
-   "id": "naces-e87957d196c2",
-   "title": "Phillips 66 - Tacoma Terminal TTX/DPX",
-   "start": "2027-04-14T08:00-07:00",
-   "end": "2027-04-14T15:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment, Table Top",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
    "id": "marex-62397eb5f569",
    "title": "Port of Kalama — Commission Meeting",
    "start": "2027-04-14T17:30-07:00",
@@ -1048,20 +978,6 @@
    "source": "marex",
    "sourceLabel": "Marine Exchange of Puget Sound",
    "url": "https://portofkalama.com/discover-the-port/board-of-commissioners/"
-  },
-  {
-   "id": "naces-47238c6272fa",
-   "title": "Phillips 66 - Renton Terminal TTX/DPX",
-   "start": "2027-04-15T08:00-07:00",
-   "end": "2027-04-15T15:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment, Table Top",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
   },
   {
    "id": "marex-448c8f47f1bd",
@@ -1204,20 +1120,6 @@
    "url": "https://www.nwseaportalliance.com/about-us/governance"
   },
   {
-   "id": "naces-e7487b2cba75",
-   "title": "Maritime Fire & Safety Association DPX",
-   "start": "2027-05-05T08:00-07:00",
-   "end": "2027-05-05T13:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
    "id": "marex-3ba406bd8e3d",
    "title": "Port of Anacortes — Regular Commission Meeting",
    "start": "2027-05-06T18:00-07:00",
@@ -1260,6 +1162,20 @@
    "url": "https://portolympia.com"
   },
   {
+   "id": "marexc-32e779a776eb",
+   "title": "Puget Sound Harbor Safety Committee — Quarterly Meeting",
+   "start": "2027-05-11",
+   "end": "2027-05-11",
+   "allDay": true,
+   "category": "regulatory",
+   "subtype": "",
+   "location": "",
+   "notes": "Date listed in the committee's 2027 meeting archive. Time and location are posted on the committee page closer to the meeting. Open to the public.",
+   "source": "marex-committee",
+   "sourceLabel": "Marine Exchange of Puget Sound",
+   "url": "https://marexps.com/puget-sound-harbor-safety-committee/"
+  },
+  {
    "id": "marex-121d79cbdbdc",
    "title": "Port of Grays Harbor — Commission Meeting",
    "start": "2027-05-11T09:00-07:00",
@@ -1288,20 +1204,6 @@
    "url": "https://portofpa.com/about-us/port-commission/"
   },
   {
-   "id": "naces-a9bf2de1d8c1",
-   "title": "Union Pacific Railroad DPX",
-   "start": "2027-05-11T09:00-07:00",
-   "end": "2027-05-11T13:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment",
-   "location": "Vancouver Lake",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
    "id": "marex-da131f149870",
    "title": "Port of Vancouver USA — Commission Meeting",
    "start": "2027-05-11T09:30-07:00",
@@ -1314,20 +1216,6 @@
    "source": "marex",
    "sourceLabel": "Marine Exchange of Puget Sound",
    "url": "https://www.portvanusa.com/commission/agendas-minutes/"
-  },
-  {
-   "id": "marex-c693fc1698e8",
-   "title": "Puget Sound Harbor Safety Committee — Quarterly Meeting",
-   "start": "2027-05-11T10:00-07:00",
-   "end": "2027-05-11T12:00-07:00",
-   "allDay": false,
-   "category": "regulatory",
-   "subtype": "",
-   "location": "WA Dept of Ecology NW Regional Office, Shoreline, WA (hybrid)",
-   "notes": "PSHSC quarterly meeting. Time and location follow the 2026 pattern; confirm in the meeting notice.",
-   "source": "marex",
-   "sourceLabel": "Marine Exchange of Puget Sound",
-   "url": "https://marexps.com/puget-sound-harbor-safety-committee/"
   },
   {
    "id": "marexc-396d729a8dab",
@@ -1370,34 +1258,6 @@
    "source": "marex",
    "sourceLabel": "Marine Exchange of Puget Sound",
    "url": "https://maritime.seattlecentral.edu/tours-and-information"
-  },
-  {
-   "id": "naces-10c9d935e7bb",
-   "title": "Kinder Morgan OR WCD",
-   "start": "2027-05-12T08:00-07:00",
-   "end": "2027-05-12T16:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "TBD",
-   "notes": "USCG, ODEQ, EPA, FOS Coordinator, SOS Coordinator, PIO(JIC), Wildlife Response presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-627196bc2f76",
-   "title": "Union Pacific Railroad WCD",
-   "start": "2027-05-12T08:00-07:00",
-   "end": "2027-05-12T17:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "Vancouver Lake",
-   "notes": "State of Washington , FOS Coordinator, SOS Coordinator presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
   },
   {
    "id": "marex-216395675b27",
@@ -1638,102 +1498,18 @@
    "url": "https://maritime.seattlecentral.edu/tours-and-information"
   },
   {
-   "id": "naces-2fa9aa1edaee",
-   "title": "Phillips 66- Moses Lake TTX",
-   "start": "2027-06-14T13:00-07:00",
-   "end": "2027-06-14T17:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Table Top",
+   "id": "marexc-f05c0fe6b103",
+   "title": "Puget Sound Harbor Safety Committee — Quarterly Meeting",
+   "start": "2027-09-13",
+   "end": "2027-09-13",
+   "allDay": true,
+   "category": "regulatory",
+   "subtype": "",
    "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-fbdbaabb8ffc",
-   "title": "Phillips 66- Moses Lake DPX",
-   "start": "2027-06-15T08:00-07:00",
-   "end": "2027-06-15T12:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-04a4022df7fe",
-   "title": "Phillips 66- Spokane TTX",
-   "start": "2027-06-16T13:00-07:00",
-   "end": "2027-06-16T17:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Table Top",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-f58a316ffaea",
-   "title": "Phillips 66- Spokane DPX",
-   "start": "2027-06-17T08:00-07:00",
-   "end": "2027-06-17T12:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-a522bdeadc19",
-   "title": "Phillips 66 - Portland Terminal OR WCD",
-   "start": "2027-06-23T12:00-07:00",
-   "end": "2027-06-24T16:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "Oregon Drill",
-   "notes": "Oregon DEQ, FOS Coordinator, SOS Coordinator, PIO(JIC), Trustee Agency Environment Unit presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-d1ab47941193",
-   "title": "TLP/SeaPort Terminal - DPX",
-   "start": "2027-07-28T08:00-07:00",
-   "end": "2027-07-28T13:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-ba5f27384c09",
-   "title": "Navy Region Northwest",
-   "start": "2027-08-11T08:00-07:00",
-   "end": "2027-08-12T17:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "TBD",
-   "notes": "FOS Coordinator, SOS Coordinator, PIO(JIC), Wildlife Response presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
+   "notes": "Date listed in the committee's 2027 meeting archive. Time and location are posted on the committee page closer to the meeting. Open to the public.",
+   "source": "marex-committee",
+   "sourceLabel": "Marine Exchange of Puget Sound",
+   "url": "https://marexps.com/puget-sound-harbor-safety-committee/"
   },
   {
    "id": "marexc-9fddc98bb80f",
@@ -1750,62 +1526,6 @@
    "url": "https://marexps.com/puget-sound-marine-firefighting-commission/"
   },
   {
-   "id": "naces-f62bd22609e8",
-   "title": "Phillips 66 Refinery WCD Reactive Phase",
-   "start": "2027-09-15T12:00-07:00",
-   "end": "2027-09-15T16:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "3901 Unick Rd Ferndale, WA 98248",
-   "notes": "USCG, WA DOE, FOS Coordinator, SOS Coordinator, PIO(JIC) presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-34df70c664ea",
-   "title": "Phillips 66 Refinery WCD",
-   "start": "2027-09-16T08:00-07:00",
-   "end": "2027-09-16T16:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "3888 Sound Way Bellingham WA 98226",
-   "notes": "USCG, WA DOE, FOS Coordinator, SOS Coordinator, PIO(JIC) presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-1208d43fb50c",
-   "title": "McCall Oil & Chemical OR WCD",
-   "start": "2027-09-22T08:00-07:00",
-   "end": "2027-09-22T17:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "TBD",
-   "notes": "FOS Coordinator, SOS Coordinator presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-61fc6b78f34f",
-   "title": "HF Sinclair WCD",
-   "start": "2027-09-23T07:00-07:00",
-   "end": "2027-09-23T16:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "",
-   "notes": "NOAA, FOS Coordinator, SOS Coordinator, PIO(JIC) presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
    "id": "marex-325bd5bd5628",
    "title": "MXPS Annual Meeting",
    "start": "2027-09-23T11:00-07:00",
@@ -1818,62 +1538,6 @@
    "source": "marex",
    "sourceLabel": "Marine Exchange of Puget Sound",
    "url": "https://marexps.com/wa-maritime-calendar/"
-  },
-  {
-   "id": "naces-70c5edbb3691",
-   "title": "Maritime Fire & Safety Association DPX",
-   "start": "2027-09-29T08:00-07:00",
-   "end": "2027-09-29T13:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-5014d27e806c",
-   "title": "TLP/SeaPort Terminal TTX",
-   "start": "2027-10-05T08:00-07:00",
-   "end": "2027-10-05T13:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Table Top",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-711a06b58bb7",
-   "title": "Marathon Petroleum",
-   "start": "2027-10-07T08:00-07:00",
-   "end": "2027-10-07T16:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "Port Angeles, WA",
-   "notes": "WA ECY, OR DEQ, USCG/EPA, WA F&W, US F&W, FOS Coordinator, SOS Coordinator, PIO(JIC), Trustee Agency Environment Unit, Wildlife Response presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-8c9f9e57076d",
-   "title": "Tacoma Rail WCD",
-   "start": "2027-10-14T08:00-07:00",
-   "end": "2027-10-14T16:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
   },
   {
    "id": "wsmc-50ecaa871498",
@@ -1904,20 +1568,6 @@
    "url": "https://www.wsmcoop.org/2026-seminar"
   },
   {
-   "id": "naces-de0918713932",
-   "title": "Tidewater - WCD Drill Training",
-   "start": "2027-10-20T08:00-07:00",
-   "end": "2027-10-20T16:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "Vancouver, WA",
-   "notes": "FOS Coordinator, SOS Coordinator, PIO(JIC), Trustee Agency Environment Unit, Wildlife Response presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
    "id": "wsmc-999f619421d5",
    "title": "WSMC 2027 Preparedness Conference: Conference Day",
    "start": "2027-10-21",
@@ -1930,48 +1580,6 @@
    "source": "wsmc",
    "sourceLabel": "WSMC",
    "url": "https://www.wsmcoop.org/2026-seminar"
-  },
-  {
-   "id": "naces-d98b36f6252f",
-   "title": "Tidewater WCD",
-   "start": "2027-10-21T07:00-07:00",
-   "end": "2027-10-21T17:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Worst-case Table Top",
-   "location": "Vancouver, WA",
-   "notes": "FOS Coordinator, SOS Coordinator, PIO(JIC), Trustee Agency Environment Unit, Wildlife Response presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-f6100912fd81",
-   "title": "Maritime Fire & Safety Association TTX",
-   "start": "2027-10-27T08:00-07:00",
-   "end": "2027-10-27T13:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Table Top",
-   "location": "",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
-  },
-  {
-   "id": "naces-22aff6888a59",
-   "title": "BP Cherry Point TTX",
-   "start": "2027-10-28T08:00-07:00",
-   "end": "2027-10-28T16:00-07:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Table Top",
-   "location": "",
-   "notes": "WA ECY, SOS Coordinator, PIO(JIC), Trustee Agency Environment Unit presence requested",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
   },
   {
    "id": "wsmc-f6a30cc048f3",
@@ -1988,18 +1596,18 @@
    "url": "https://www.wsmcoop.org"
   },
   {
-   "id": "naces-598244d86549",
-   "title": "Phillips 66- Moses Lake DPX",
-   "start": "2027-11-09T08:00-08:00",
-   "end": "2027-11-09T13:00-08:00",
-   "allDay": false,
-   "category": "drill",
-   "subtype": "Deployment",
-   "location": "Moses Lake",
-   "notes": "",
-   "source": "naces",
-   "sourceLabel": "WA Ecology NACES",
-   "url": "https://apps.ecology.wa.gov/naces/"
+   "id": "marexc-b49a88afaa12",
+   "title": "Puget Sound Harbor Safety Committee — Quarterly Meeting",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "allDay": true,
+   "category": "regulatory",
+   "subtype": "",
+   "location": "",
+   "notes": "Date listed in the committee's 2027 meeting archive. Time and location are posted on the committee page closer to the meeting. Open to the public.",
+   "source": "marex-committee",
+   "sourceLabel": "Marine Exchange of Puget Sound",
+   "url": "https://marexps.com/puget-sound-harbor-safety-committee/"
   },
   {
    "id": "marexc-06efb8175f83",
